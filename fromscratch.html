@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A personal guide to boogie boarding, ocean conditions, and Southern California beaches.">
+    <title>Into the Barrel &mdash; A Passion for Bodyboarding</title>
+    <!-- Custom stylesheet for this page. All local paths are relative for GitHub Pages. -->
+    <link rel="stylesheet" href="css/fromscratch.css">
+</head>
+<body>
+    <!-- Header layout, local bodyboarding image, and Back to Top target. -->
+    <header class="hero" id="top">
+        <!-- Image source: The Foam Co., https://thefoamco.com/ -->
+        <img class="hero-image" src="assets/img/kawika-barrel.jpg" alt="Kawika Kamai riding a blue bodyboard inside a turquoise barrel">
+        <div class="wrap hero-heading">
+            <h1>Into the Barrel</h1>
+            <p>A Passion for Bodyboarding</p>
+        </div>
+    </header>
+
+    <!-- Navigation layout and the four required on-page anchor links. -->
+    <nav class="section-nav" aria-label="On this page">
+        <div class="wrap link-row">
+            <a href="#equipment">Equipment</a>
+            <a href="#ocean-conditions">Ocean Conditions</a>
+            <a href="#video">Video</a>
+            <a href="#statistics">Statistics</a>
+            <a href="webapp.html"><strong>Play Kingdom Defense</strong></a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Main content layout. -->
+        <div class="wrap page-content">
+            <section class="intro" aria-labelledby="about-heading">
+                <h2 id="about-heading">About Boogie Boarding</h2>
+                <p>Boogie boarding is one of my favorite hobbies. I love the feeling of being in the ocean, catching waves, and improving my skills. One of the most interesting parts of boogie boarding is learning how wave height, swell direction, tides, and wind affect the quality of the waves.</p>
+            </section>
+
+            <!-- The ordered list contains four unordered lists. -->
+            <ol class="topic-list">
+                <li id="equipment">
+                    <h2>Essential Equipment</h2>
+                    <ul>
+                        <li>Bodyboard</li>
+                        <li>Swim fins</li>
+                        <li>Leash</li>
+                        <li>Wetsuit</li>
+                    </ul>
+                </li>
+                <li id="ocean-conditions">
+                    <h2>Understanding Ocean Conditions</h2>
+                    <ul>
+                        <li>Wave height</li>
+                        <li>Swell direction</li>
+                        <li>Tide conditions</li>
+                        <li>Wind direction</li>
+                    </ul>
+                </li>
+                <li>
+                    <h2>Bodyboarding Techniques</h2>
+                    <ul>
+                        <li>Catching waves</li>
+                        <li>Bottom turns</li>
+                        <li>Trimming</li>
+                        <li>Riding barrels</li>
+                    </ul>
+                </li>
+                <li>
+                    <h2>Southern California Beaches</h2>
+                    <ul>
+                        <li>Salt Creek Beach</li>
+                        <li>Newport Beach</li>
+                        <li>Huntington Beach</li>
+                        <li>Laguna Beach</li>
+                    </ul>
+                </li>
+            </ol>
+
+            <!-- Required YouTube video, embedded with a responsive iframe. -->
+            <section id="video" class="media-section">
+                <h2>Bodyboarding Video</h2>
+                <div class="video-frame">
+                    <iframe src="https://www.youtube.com/embed/WSrkKtqCBFM"
+                        title="Highlights from finals day at the 2026 Sintra Bodyboard Pro" loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <a class="media-link" href="https://www.youtube.com/watch?v=WSrkKtqCBFM">Watch on YouTube</a>
+            </section>
+
+            <!-- Interactive public dashboard using Tableau's official Embedding API v3. -->
+            <section id="statistics" class="media-section">
+                <h2>Ocean Conditions Statistics</h2>
+                <p>Explore estimated surf heights, swell direction, wave period, and wind at San Diego County beaches in Clair Wyant's interactive dashboard. Scroll within the dashboard to see all columns and the map.</p>
+                <div class="tableau-frame" role="region" aria-label="Scrollable San Diego surf conditions dashboard" tabindex="0">
+                    <div class="tableau-canvas">
+                        <tableau-viz
+                            src="https://public.tableau.com/views/SanDiegoOceanConditions/SanDiegoCountyBeachConditions"
+                            width="100%" height="1850px" toolbar="bottom" hide-tabs>
+                        </tableau-viz>
+                    </div>
+                </div>
+                <a class="media-link" href="https://public.tableau.com/app/profile/clair.wyant1051/viz/SanDiegoOceanConditions/SanDiegoCountyBeachConditions">Open on Tableau Public</a>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer layout, Back to Top anchor, and links to the two project pages. -->
+    <footer class="site-footer">
+        <div class="wrap link-row">
+            <a href="#top">Back to Top</a>
+            <a href="index.html">Back to My Portfolio</a>
+            <a href="webapp.html">Play Kingdom Defense</a>
+        </div>
+    </footer>
+
+    <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</body>
+</html>
